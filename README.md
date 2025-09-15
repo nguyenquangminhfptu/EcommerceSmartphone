@@ -1,5 +1,5 @@
 # TechStore - Cửa hàng điện thoại thông minh
-
+Nguyễn Quang Minh
 ## Giới thiệu
 TechStore là một ứng dụng web bán điện thoại thông minh được xây dựng bằng Java Servlet và JSP. Giao diện được thiết kế hiện đại, responsive và thân thiện với người dùng.
 
